@@ -1,0 +1,8 @@
+{
+  "name": "onsen-cerulean",
+  "version": 3,
+  "codename": "still water",
+  "updated": "2026-11-03",
+  "home": "This folder (dashboard/brand) is the only copy of the brand. On the Mac, ~/.claude/skills/my-brand/brand is a symbolic link to ~/dashboard/brand, so git pull updates the skill too. Change the brand here, on a branch, through a pull request; never copy files into or out of the skill.",
+  "changes": "3: states (one colour, one meaning), kanji (dictionary layout for a single kanji), maps (callout tails, labels never cut, placement and zoom). From the Japan trip review."
+}

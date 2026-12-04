@@ -1,0 +1,20 @@
+/* Site layout. Colours, type and motion come from brand/ (a copy of dashboard/brand; see brand/VERSION). */
+body { min-height: 100dvh; display: flex; flex-direction: column; }
+main { flex: 1; }
+body > .wrap, .band > .wrap { width: 100%; }
+
+.masthead { display: flex; align-items: center; gap: var(--space-4); padding-block: var(--space-5); }
+.stamp { width: 44px; height: 44px; flex: none; color: var(--accent); transform: rotate(-6deg); }
+
+.hero { padding-block: var(--space-8) var(--space-7); }
+.hero h1 { font-size: var(--step-5); }
+.lede { margin-top: var(--space-5); font-size: var(--step-2); font-weight: 300; line-height: 1.3; max-width: 28ch; }
+
+.soon { padding-block: var(--space-6) var(--space-8); display: grid; gap: var(--space-2); }
+
+.band { background: var(--band); color: var(--band-text); padding-block: var(--space-6); font-weight: 500; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero, .soon { animation: feel-appear var(--dur-settle) var(--ease-out) both; }
+  .soon { animation-delay: 80ms; }
+}

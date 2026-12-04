@@ -2,33 +2,41 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Claire Doran</title>
 <meta name="description" content="Claire Doran: AI-enabled delivery and intelligence for public-interest work.">
-<style>
-  :root { --bg: #faf8f4; --ink: #22201c; --muted: #6b665d; --line: #e4dfd5; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #1b1a18; --ink: #ece8e0; --muted: #a39d92; --line: #34312c; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
-         font: 18px/1.6 Georgia, "Iowan Old Style", serif; }
-  main { max-width: 38rem; margin: 0 auto; padding: 18vh 1.25rem 4rem; }
-  h1 { font-weight: normal; font-size: 2.2rem; margin: 0 0 .5rem; letter-spacing: -.01em; }
-  .lede { font-size: 1.2rem; margin: 0 0 2.5rem; }
-  p { margin: 0 0 1rem; }
-  .muted { color: var(--muted); }
-  footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem;
-           font: 15px/1.5 system-ui, sans-serif; color: var(--muted); }
-  a { color: inherit; }
-</style>
+<meta name="theme-color" content="#FCFBF9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#082A3A" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="brand/tokens.css">
+<link rel="stylesheet" href="brand/feel.css">
+<link rel="stylesheet" href="brand/base.css">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<main>
-  <h1>Claire Doran</h1>
-  <p class="lede">AI-enabled delivery and intelligence for public-interest work.</p>
-  <p class="muted">A portfolio of recent work is on its way.</p>
-  <footer>clairedoran.com</footer>
+<header class="wrap masthead">
+  <svg class="stamp" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="32" r="23" fill="none" stroke="currentColor" stroke-width="1"/><text x="32" y="40" text-anchor="middle" font-size="20" font-weight="600" letter-spacing="-1" fill="currentColor">CD</text></svg>
+  <span class="label">clairedoran.com</span>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Claire Doran</h1>
+    <p class="lede">AI-enabled delivery and <span class="hl">intelligence</span> for public-interest work.</p>
+  </section>
+
+  <hr class="rule">
+
+  <section class="soon">
+    <p class="label">Portfolio</p>
+    <p>A portfolio of recent work is on its way.</p>
+  </section>
 </main>
+
+<footer class="band">
+  <div class="wrap">Claire Doran</div>
+</footer>
 </body>
 </html>
